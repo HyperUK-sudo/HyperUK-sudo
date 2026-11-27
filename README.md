@@ -1,5 +1,5 @@
 ## Hi, I'm DaniCcimo! 👋
-Aspiring developer and kernel builder for Blossom (Redmi 9A/9C)!
+Aspiring developer and kernels builder for Blossom (Redmi 9A/9C)!
 
 I speak Russian, and I also know English. I also have my own Telegram channel where I post my builds - https://t.me/hyperuk_stuff
 
